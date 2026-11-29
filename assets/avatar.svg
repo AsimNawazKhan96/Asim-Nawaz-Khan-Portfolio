@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" role="img" aria-label="Placeholder avatar with the letter A">
+  <rect width="360" height="440" fill="#E4E9FF"/>
+  <g fill="none" stroke="#3250F0" stroke-opacity=".25" stroke-width="2">
+    <path d="M0 330h360M0 370h360M0 410h360"/>
+  </g>
+  <g fill="#8FA2FF"><rect x="30" y="330" width="120" height="14" rx="4"/><rect x="170" y="370" width="150" height="14" rx="4"/><rect x="60" y="410" width="90" height="14" rx="4"/></g>
+  <rect x="210" y="330" width="60" height="14" rx="4" fill="#F2A31B"/>
+  <text x="180" y="270" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="220" fill="#101A33">A</text>
+</svg>
